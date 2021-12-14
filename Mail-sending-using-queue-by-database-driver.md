@@ -60,6 +60,9 @@ resources/views/mail/user.blade.php
 `UserMailableJob` ကို Run တဲ့အခါ Mail ပို့ရန်အတွက် handle method မှာ အောက်က code ကို ကူးထည့်ပါ။
 
 ```php
+use App\Mail\UserMailable;
+use Illuminate\Support\Facades\Mail;
+
 public function handle()
 {
     Mail::to('johndoe@test.com')->send(new UserMailable());
