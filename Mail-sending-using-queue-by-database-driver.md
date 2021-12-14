@@ -4,7 +4,7 @@ Web Application ဖန်တီးတဲ့အခါမှာ တချို့
 
 # Configuring Laravel queues
 
-Job (Queue တွင် အစဉ်အတိုင်းလုပ်မ့ အလုပ်) တွေကို Run ဖို့အတွက် သင့်တော်မယ့် [Queue Connection](https://laravel.com/docs/8.x/queues#driver-prerequisites) ကိုချိတ်ဆက်ပေးဖို့ပါမယ်။ Laravel က Queue Driver (Database, Redis) စသဖြင့် အသုံးပြုနိင်ပါတယ်။ အခု နမူနာ သင်ခန်းစာမှာ Database ကိုအသုံးပြုသွားပါမယ်။
+Job (Queue တွင် အစဉ်အတိုင်းလုပ်မ့ယ် အလုပ်) တွေကို Run ဖို့အတွက် သင့်တော်မယ့် [Queue Connection](https://laravel.com/docs/8.x/queues#driver-prerequisites) ကိုချိတ်ဆက်ပေးဖို့ပါမယ်။ Laravel က Queue Driver (Database, Redis) စသဖြင့် အသုံးပြုနိင်ပါတယ်။ အခု နမူနာ သင်ခန်းစာမှာ Database ကိုအသုံးပြုသွားပါမယ်။
 
 Database ကိုအသုံးပြုမယ်ဆိုတော့ Job တွေသိမ်းဆည်းနိုင်ဖို့အတွက် ပထမဦးဆုံး Job Table တည်ဆောက်ဖို့အတွက် အခု command ကို run ပေးပါ။
 
