@@ -1,6 +1,6 @@
 # Introduction
 
-Web Application ဖန်တီးတဲ့အခါမှာ တချို့လုပ်ဆောင်ချက်တွေက အချိန်အတော်ကြာတာတွေရှိပါတယ်။ ဥပမာ CSV Import လုပ်တဲ့အခါတွေမှာ့ါ။ ဒီလို ကြာတဲ့လုပ်ဆောင်ချက်ကို Background မှာလုပ်မယ်ဆိုရင် အသုံးပြုသူ‌တွေအတွက် စောင့်ရတဲ့ အချိန်သက်သာပါလိမ့်မယ်။ Laravel မှာ [Queue](https://laravel.com/docs/8.x/queues) ကိုအသုံးပြုပြီး Background Job တွေ Run လို့ရနိုင်ပါတယ်။
+Web Application ဖန်တီးတဲ့အခါမှာ တချို့လုပ်ဆောင်ချက်တွေက အချိန်အတော်ကြာတာတွေရှိပါတယ်။ ဥပမာ CSV Import လုပ်တဲ့အခါတွေမှာ။ ဒီလို ကြာတဲ့လုပ်ဆောင်ချက်ကို Background မှာလုပ်မယ်ဆိုရင် အသုံးပြုသူ‌တွေအတွက် စောင့်ရတဲ့ အချိန်သက်သာပါလိမ့်မယ်။ Laravel မှာ [Queue](https://laravel.com/docs/8.x/queues) ကိုအသုံးပြုပြီး Background Job တွေ Run လို့ရနိုင်ပါတယ်။
 
 # Configuring Laravel queues
 
